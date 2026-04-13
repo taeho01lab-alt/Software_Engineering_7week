@@ -9,7 +9,7 @@ import React from "react";
  */
 const ProjectCard = ({ title, description, image, link }) => {
   return (
-    <div className="project-card">
+    <div className="project-card" style={{ fontFamily: 'Verdana, sans-serif', fontSize: '16px', backgroundColor: '#f0e68c' }}>
       <h3>{title}</h3>
       {/* 프로젝트 이미지가 있는 경우 표시 */}
       {image && (
